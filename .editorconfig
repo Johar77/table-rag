@@ -1,0 +1,41 @@
+# EditorConfig: https://editorconfig.org
+# Ensures consistent formatting across all editors and IDEs.
+
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+# Java — 4-space indent (Google Java Style)
+[*.java]
+indent_style = space
+indent_size = 4
+max_line_length = 120
+
+# TypeScript, Vue, JavaScript — 2-space indent
+[*.{ts,tsx,js,jsx,vue}]
+indent_style = space
+indent_size = 2
+max_line_length = 100
+
+# JSON, YAML — 2-space indent
+[*.{json,yml,yaml}]
+indent_style = space
+indent_size = 2
+
+# XML (pom.xml, checkstyle.xml) — 2-space indent
+[*.xml]
+indent_style = space
+indent_size = 2
+
+# Markdown — no trim trailing whitespace (double space = line break)
+[*.md]
+trim_trailing_whitespace = false
+
+# Shell scripts
+[*.sh]
+indent_style = space
+indent_size = 2

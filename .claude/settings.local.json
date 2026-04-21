@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mvn compile:*)",
+      "Bash(mvn --version)",
+      "Bash(mvn help:effective-settings)",
+      "Read(//c/Program Files/**)",
+      "Read(//d/Program Files/Java//**)",
+      "Bash(\"/d/Program Files/Java/jdk-17/bin/java\" -version)",
+      "Bash(JAVA_HOME=\"/d/Program Files/Java/jdk-17\" mvn compile -q)",
+      "Bash(JAVA_HOME=\"/d/Program Files/Java/jdk-17\" mvn compile -U -q)",
+      "Bash(JAVA_HOME=\"/d/Program Files/Java/jdk-17\" mvn compile -s settings-project.xml -U)",
+      "Bash(JAVA_HOME=\"/d/Program Files/Java/jdk-17\" mvn compile -gs settings-global.xml -s settings-project.xml -U)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" \"https://repo.spring.io/milestone/org/springframework/ai/spring-ai-openai-spring-boot-starter/1.0.0-M6/spring-ai-openai-spring-boot-starter-1.0.0-M6.pom\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" \"https://repo.maven.apache.org/maven2/org/springframework/ai/spring-ai-openai-spring-boot-starter/1.0.0/spring-ai-openai-spring-boot-starter-1.0.0.pom\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" \"https://repo.maven.apache.org/maven2/org/springframework/ai/spring-ai-openai-spring-boot-starter/1.0.0-M6/spring-ai-openai-spring-boot-starter-1.0.0-M6.pom\")",
+      "Bash(JAVA_HOME=\"/d/Program Files/Java/jdk-17\" MAVEN_OPTS=\"-Dfile.encoding=UTF-8\" mvn compile -gs settings-global.xml -s settings-project.xml)",
+      "Bash(\"/d/Program Files/Java/jdk-17/bin/jar\" tf \"/c/Users/johar/.m2/repository/org/springframework/ai/spring-ai-core/1.0.0-M6/spring-ai-core-1.0.0-M6.jar\")",
+      "Bash(\"/d/Program Files/Java/jdk-17/bin/javap\" -classpath \"/c/Users/johar/.m2/repository/org/springframework/ai/spring-ai-core/1.0.0-M6/spring-ai-core-1.0.0-M6.jar\" org.springframework.ai.chat.messages.AssistantMessage)",
+      "Bash(\"/d/Program Files/Java/jdk-17/bin/javap\" -classpath \"/c/Users/johar/.m2/repository/org/springframework/ai/spring-ai-core/1.0.0-M6/spring-ai-core-1.0.0-M6.jar\" org.springframework.ai.chat.messages.AbstractMessage)",
+      "Bash(\"/d/Program Files/Java/jdk-17/bin/javap\" -classpath \"/c/Users/johar/.m2/repository/org/springframework/ai/spring-ai-openai/1.0.0-M6/spring-ai-openai-1.0.0-M6.jar\" org.springframework.ai.openai.OpenAiChatOptions)",
+      "Bash('/d/Program Files/Java/jdk-17/bin/javap' -classpath /c/Users/johar/.m2/repository/org/springframework/ai/spring-ai-openai/1.0.0-M6/spring-ai-openai-1.0.0-M6.jar 'org.springframework.ai.openai.OpenAiChatOptions$Builder')",
+      "Bash(JAVA_HOME=\"/d/Program Files/Java/jdk-17\" MAVEN_OPTS=\"-Dfile.encoding=UTF-8\" mvn checkstyle:check -gs settings-global.xml -s settings-project.xml)",
+      "Bash(python3 -)",
+      "Bash(python -)",
+      "Read(//e/Java/workspace/table/backend/**)",
+      "Bash(sqlite3 E:/Java/workspace/table/backend/data/tablerag.db ':*)",
+      "Bash(JAVA_HOME=\"/d/Program Files/Java/jdk-17\" MAVEN_OPTS=\"-Dfile.encoding=UTF-8\" mvn compile -gs settings-global.xml -s settings-project.xml -Dcheckstyle.skip=true)"
+    ]
+  }
+}
